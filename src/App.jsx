@@ -33,8 +33,7 @@ const projectsData = [
     description: "Full-stack sneaker & footwear store with motion-graphic hero, PKR 3,500–5,000 catalog, cart, COD checkout & admin dashboard.",
     image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85",
     tech: ["Next.js", "React", "TypeScript", "Express", "MongoDB"],
-    liveUrl: "https://stepup-footwear-store.vercel.app",
-    githubUrl: "https://github.com/farhan0999/stepup-footwear-store"
+    liveUrl: "https://stepup-footwear-store.vercel.app"
   },
   {
     id: 5,
@@ -680,18 +679,6 @@ export default function App() {
                           style={{ padding: '10px 20px', fontSize: '13px' }}
                         >
                           <span className="btn-ripple__content">View Project</span>
-                        </a>
-                      )}
-                      {project.githubUrl && (
-                        <a
-                          href={project.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn btn-outline"
-                          onClick={handleRipple}
-                          style={{ padding: '10px 18px', fontSize: '13px' }}
-                        >
-                          <span className="btn-ripple__content">GitHub ↗</span>
                         </a>
                       )}
                     </div>
