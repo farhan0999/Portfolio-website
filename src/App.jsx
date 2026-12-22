@@ -29,11 +29,12 @@ const projectsData = [
   },
   {
     id: 4,
-    title: "E-commerce Demo",
-    description: "Product listing with cart (Coming Soon).",
-    image: "https://i.postimg.cc/0yZpL7N0/ecommerce.jpg",
-    tech: ["React", "CSS"],
-    liveUrl: "#"
+    title: "STEPUP – Footwear E-Commerce",
+    description: "Full-stack sneaker & footwear store with motion-graphic hero, PKR 3,500–5,000 catalog, cart, COD checkout & admin dashboard.",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85",
+    tech: ["Next.js", "React", "TypeScript", "Express", "MongoDB"],
+    liveUrl: "https://stepup-footwear-store.vercel.app",
+    githubUrl: "https://github.com/farhan0999/stepup-footwear-store"
   },
   {
     id: 5,
@@ -45,11 +46,11 @@ const projectsData = [
   },
   {
     id: 6,
-    title: "Employee Management System",
-    description: "Using React, Python & SQL Server.",
+    title: "Smart Attendance System",
+    description: "Full-stack attendance & workforce platform using React, FastAPI & PostgreSQL.",
     image: "/images/employee management system.png",
-    tech: ["Python, React, SQL Server"],
-    liveUrl: "https://farhan0999.github.io/System/"
+    tech: ["React", "FastAPI", "PostgreSQL"],
+    liveUrl: "https://smart-attendance-app-coral.vercel.app"
   }
 ];
 
@@ -679,6 +680,18 @@ export default function App() {
                           style={{ padding: '10px 20px', fontSize: '13px' }}
                         >
                           <span className="btn-ripple__content">View Project</span>
+                        </a>
+                      )}
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn-outline"
+                          onClick={handleRipple}
+                          style={{ padding: '10px 18px', fontSize: '13px' }}
+                        >
+                          <span className="btn-ripple__content">GitHub ↗</span>
                         </a>
                       )}
                     </div>
